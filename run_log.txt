@@ -1,0 +1,19 @@
+{
+  "raw_rows": 150,
+  "valid_rows": 150,
+  "invalid_rows_removed": 0,
+  "missing_cells_raw": 0,
+  "identical_rows_after_first": 1,
+  "deduplicated_sensitivity_rows": 149,
+  "duplicate_policy": "Retain identical observations; report sensitivity analysis separately.",
+  "iqr_flagged_rows": 4,
+  "iqr_flagged_cells": 4,
+  "outlier_policy": "Retain plausible biological observations; IQR flags are not errors.",
+  "species_counts": {
+    "setosa": 50,
+    "versicolor": 50,
+    "virginica": 50
+  },
+  "petal_correlation": 0.962865431402796,
+  "max_mean_shift_after_dedup": 0.009006711409396129
+}

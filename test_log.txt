@@ -1,0 +1,13 @@
+test_balance (test_analysis.EDATests.test_balance) ... ok
+test_case_normalization (test_analysis.EDATests.test_case_normalization) ... ok
+test_correlation (test_analysis.EDATests.test_correlation) ... ok
+test_dataset_shape (test_analysis.EDATests.test_dataset_shape) ... ok
+test_duplicate_policy (test_analysis.EDATests.test_duplicate_policy) ... ok
+test_invalid_values (test_analysis.EDATests.test_invalid_values) ... ok
+test_iqr (test_analysis.EDATests.test_iqr) ... ok
+test_missing_column (test_analysis.EDATests.test_missing_column) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.049s
+
+OK
